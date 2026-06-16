@@ -65,6 +65,3 @@ The core has been fully packaged into a reusable Xilinx IP module (`controller_v
 
 ---
 
-workspace:
-   ```bash
-   git clone [https://github.com/your-username/Traffic-Light-Controller-FPGA.git](https://github.com/your-username/Traffic-Light-Controller-FPGA.git)
