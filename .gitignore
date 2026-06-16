@@ -1,0 +1,12 @@
+# Vivado directory exclusions
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+
+# OS junk files
+Thumbs.db
+Desktop.ini
